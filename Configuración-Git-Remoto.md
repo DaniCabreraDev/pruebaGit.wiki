@@ -18,19 +18,19 @@ Initialized empty Git repository in C:/pruebaGit/.git/
 4. Configuramos el usuario
 
 `Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
-$ git config user.name "DaniCabreraDev"
+$ git config user.name "Dani******"
 `
 
 5. Configuramos el email
 
 `Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
-$ git config user.email "danicabreradev@gmail.com"
+$ git config user.email "dani******@*****.com"
 `
 
 6. Añadimos el repositorio remoto de GitHub
 
 `Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
-$ git remote add origin "https://github.com/DaniCabreraDev/pruebaGit.git"
+$ git remote add origin "https://github.com/*********/pruebaGit.git"
 `
 
 Y ya tenemos conectado nuestro repositorio local al repositorio remoto de GitHub
