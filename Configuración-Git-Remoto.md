@@ -33,4 +33,4 @@ $ git config user.email "dani******@*****.com"
 $ git remote add origin "https://github.com/*********/pruebaGit.git"
 `
 
-Y ya tenemos conectado nuestro repositorio local al repositorio remoto de GitHub
+Con eso ya tenemos conectado nuestro repositorio local al repositorio remoto de GitHub
