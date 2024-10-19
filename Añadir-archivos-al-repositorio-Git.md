@@ -7,18 +7,18 @@ $ cd c:\pruebaGit
 `
 
 Comprobamos el estado del repositorio:
-`
-Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
-$ git status
-On branch master
-Your branch is up to date with 'origin/master'.
+```
+`Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)`
+`$ git status`
+`On branch master`
+`Your branch is up to date with 'origin/master'.`
 
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
-        Prueba.txt
+`Untracked files:`
+  `(use "git add <file>..." to include in what will be committed)`
+        `Prueba.txt`
 
-nothing added to commit but untracked files present (use "git add" to track)
-`
+`nothing added to commit but untracked files present (use "git add" to track)`
+```
 
 Para agregar un archivo a un repositorio Git, debes usar el comando git add.
 `
