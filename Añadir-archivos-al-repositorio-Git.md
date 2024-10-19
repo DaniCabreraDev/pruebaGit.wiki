@@ -1,10 +1,10 @@
 Comandos para añadir archivos a un repositorio Git
 
 Nos posicionamos sobre el repositorio local:
-`
-Dani@PORTATIL_DANI MINGW64 ~
-$ cd c:\pruebaGit
-`
+```
+`Dani@PORTATIL_DANI MINGW64 ~`
+`$ cd c:\pruebaGit`
+```
 
 Comprobamos el estado del repositorio:
 ```
