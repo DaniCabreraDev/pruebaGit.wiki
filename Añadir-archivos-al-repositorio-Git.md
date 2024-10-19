@@ -1,12 +1,14 @@
 Comandos para añadir archivos a un repositorio Git
 
 Nos posicionamos sobre el repositorio local:
-`Dani@PORTATIL_DANI MINGW64 ~
+`
+Dani@PORTATIL_DANI MINGW64 ~
 $ cd c:\pruebaGit
 `
 
 Comprobamos el estado del repositorio:
-`Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
+`
+Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
 $ git status
 On branch master
 Your branch is up to date with 'origin/master'.
@@ -19,7 +21,8 @@ nothing added to commit but untracked files present (use "git add" to track)
 `
 
 Para agregar un archivo a un repositorio Git, debes usar el comando git add.
-`Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
+`
+Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
 $ git add Prueba.txt
 `
 Con esto se agrega automáticamente y provisionalmente nuestro archivo al repositorio.
@@ -27,7 +30,8 @@ Con esto se agrega automáticamente y provisionalmente nuestro archivo al reposi
 Una vez que hayas agregado un archivo a un repositorio Git, debes confirmar los cambios.
 Para confirmar los cambios en un repositorio Git, debes usar el comando git commit.
 Se usa el comando `git commit` seguido de `-m` y un mensaje para este commit de confirmación `"Mensaje de confirmación"`
-`Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
+`
+Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
 $ git commit -m "Mensaje de confirmación"
 [master 2c62828] Mensaje de confirmación
  1 file changed, 0 insertions(+), 0 deletions(-)
@@ -37,7 +41,8 @@ $ git commit -m "Mensaje de confirmación"
 Una vez que hayas confirmado los cambios en un repositorio Git, puedes enviar los cambios a un repositorio remoto.
 Para enviar los cambios a un repositorio remoto, debes usar el comando git push.
 Se usa el comando `git push` seguido de `-u` seguido del nombre del repositorio por defecto `origin` y la rama en este caso es la rama principal que se llama `master`
-`Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
+`
+Dani@PORTATIL_DANI MINGW64 /c/pruebaGit (master)
 $ git push -u origin master
 Enumerating objects: 4, done.
 Counting objects: 100% (4/4), done.
